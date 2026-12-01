@@ -98,7 +98,7 @@ CoinTra/
 
 1. Clone the repository into your web server folder (for Laragon, `C:\laragon\www`):
    ```bash
-   git clone https://github.com/yeldsg/cointra.git
+   git clone https://github.com/kathdzamora/cointra.git
    ```
 2. Create a MySQL database named `cointra` and import `database_schema.sql` (for example, through phpMyAdmin or HeidiSQL).
 3. If your MySQL login is not `root` with no password, update the settings in `config/Database.php`.
@@ -122,4 +122,4 @@ CoinTra was built as a team project for a web development course (September – 
 ## Author
 
 **Kathrina Marhiel Zamora** · BS Information Technology, Pampanga State University
-GitHub: [@yeldsg](https://github.com/yeldsg) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/yeldsg](https://www.linkedin.com/in/yeldsg)
+GitHub: [@kathdzamora](https://github.com/kathdzamora) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/kathdzamora](https://www.linkedin.com/in/kathdzamora)
